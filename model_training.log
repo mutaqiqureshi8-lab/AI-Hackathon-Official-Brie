@@ -1,0 +1,13 @@
+2026-02-12 16:40:05,864 - INFO - ==================================================
+2026-02-12 16:40:05,865 - INFO - MARKETING AI - MODEL TRAINING PIPELINE
+2026-02-12 16:40:05,865 - INFO - ==================================================
+2026-02-12 16:40:05,871 - INFO - Generating 2000 samples of marketing data...
+2026-02-12 16:40:05,888 - INFO - Dataset generated successfully!
+2026-02-12 16:40:06,024 - INFO - Dataset saved to 'data/marketing_data_pkr.csv'
+2026-02-12 16:40:06,027 - INFO - Starting model training...
+2026-02-12 16:40:15,322 - INFO - Model trained successfully!
+2026-02-12 16:40:15,322 - INFO - Train R²: 0.992
+2026-02-12 16:40:15,327 - INFO - Test R²: 0.932
+2026-02-12 16:40:15,327 - INFO - CV R²: 0.960 (+/- 0.024)
+2026-02-12 16:40:15,336 - INFO - MAPE: 16.7%
+2026-02-12 16:40:15,403 - ERROR - Training failed: 'charmap' codec can't encode character '\u20a8' in position 5: character maps to <undefined>
